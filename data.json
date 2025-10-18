@@ -1,0 +1,345 @@
+{
+  "neighborhoods": [
+    "Zona Colonial",
+    "Gazcue",
+    "Naco",
+    "Piantini",
+    "Bella Vista",
+    "Los Mina",
+    "Villa Mella",
+    "Herrera",
+    "San Carlos",
+    "Cristo Rey",
+    "Los Alcarrizos",
+    "Santo Domingo Oeste",
+    "Boca Chica",
+    "Villa Duarte",
+    "Los Tres Ojos",
+    "Arroyo Hondo",
+    "La Esperilla",
+    "Ciudad Nueva"
+  ],
+  "routes": [
+    {
+      "id": 1,
+      "from": "Zona Colonial",
+      "to": "Naco",
+      "segments": [
+        {
+          "type": "concho",
+          "time": 15,
+          "cost": 25,
+          "conditions": []
+        },
+        {
+          "type": "guagua",
+          "time": 10,
+          "cost": 15,
+          "conditions": [
+            {
+              "name": "lluvia",
+              "pct": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "from": "Zona Colonial",
+      "to": "Naco",
+      "segments": [
+        {
+          "type": "motoconcho",
+          "time": 12,
+          "cost": 50,
+          "conditions": [
+            {
+              "name": "lluvia",
+              "pct": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "from": "Gazcue",
+      "to": "Piantini",
+      "segments": [
+        {
+          "type": "concho",
+          "time": 8,
+          "cost": 25,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "from": "Los Mina",
+      "to": "Zona Colonial",
+      "segments": [
+        {
+          "type": "guagua",
+          "time": 25,
+          "cost": 30,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 35
+            }
+          ]
+        },
+        {
+          "type": "concho",
+          "time": 10,
+          "cost": 25,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "from": "Villa Mella",
+      "to": "Gazcue",
+      "segments": [
+        {
+          "type": "guagua",
+          "time": 30,
+          "cost": 35,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "from": "Naco",
+      "to": "Bella Vista",
+      "segments": [
+        {
+          "type": "concho",
+          "time": 5,
+          "cost": 25,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "from": "Piantini",
+      "to": "Cristo Rey",
+      "segments": [
+        {
+          "type": "guagua",
+          "time": 15,
+          "cost": 25,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 30
+            }
+          ]
+        },
+        {
+          "type": "motoconcho",
+          "time": 8,
+          "cost": 40,
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "from": "Los Alcarrizos",
+      "to": "Gazcue",
+      "segments": [
+        {
+          "type": "carro_publico",
+          "time": 20,
+          "cost": 50,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "from": "Zona Colonial",
+      "to": "Bella Vista",
+      "segments": [
+        {
+          "type": "concho",
+          "time": 18,
+          "cost": 30,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "from": "Gazcue",
+      "to": "Los Mina",
+      "segments": [
+        {
+          "type": "guagua",
+          "time": 28,
+          "cost": 35,
+          "conditions": [
+            {
+              "name": "lluvia",
+              "pct": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "from": "Arroyo Hondo",
+      "to": "Zona Colonial",
+      "segments": [
+        {
+          "type": "guagua",
+          "time": 22,
+          "cost": 30,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "from": "Ciudad Nueva",
+      "to": "Piantini",
+      "segments": [
+        {
+          "type": "concho",
+          "time": 12,
+          "cost": 25,
+          "conditions": [
+            {
+              "name": "hora_pico",
+              "pct": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "from": "Villa Duarte",
+      "to": "Cristo Rey",
+      "segments": [
+        {
+          "type": "guagua",
+          "time": 20,
+          "cost": 30,
+          "conditions": [
+            {
+              "name": "lluvia",
+              "pct": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "from": "Herrera",
+      "to": "Naco",
+      "segments": [
+        {
+          "type": "motoconcho",
+          "time": 15,
+          "cost": 60,
+          "conditions": [
+            {
+              "name": "lluvia",
+              "pct": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "from": "San Carlos",
+      "to": "Gazcue",
+      "segments": [
+        {
+          "type": "concho",
+          "time": 10,
+          "cost": 25,
+          "conditions": []
+        }
+      ]
+    }
+  ],
+  "transportTypes": {
+    "concho": {
+      "name": "Concho",
+      "description": "Vehículo compartido de ruta fija",
+      "capacity": 6,
+      "avgSpeed": 25
+    },
+    "guagua": {
+      "name": "Guagua",
+      "description": "Autobús de transporte público",
+      "capacity": 40,
+      "avgSpeed": 30
+    },
+    "carro_publico": {
+      "name": "Carro Público",
+      "description": "Taxi compartido de ruta",
+      "capacity": 5,
+      "avgSpeed": 35
+    },
+    "motoconcho": {
+      "name": "Motoconcho",
+      "description": "Motocicleta taxi",
+      "capacity": 2,
+      "avgSpeed": 40
+    }
+  },
+  "conditions": {
+    "lluvia": {
+      "name": "Lluvia",
+      "icon": "🌧️",
+      "description": "Condiciones de lluvia que afectan el tráfico"
+    },
+    "hora_pico": {
+      "name": "Hora Pico",
+      "icon": "⏰",
+      "description": "Horas de mayor congestión vehicular"
+    },
+    "paro": {
+      "name": "Paro de Transporte",
+      "icon": "🚫",
+      "description": "Paro o huelga del transporte público"
+    }
+  }
+}
